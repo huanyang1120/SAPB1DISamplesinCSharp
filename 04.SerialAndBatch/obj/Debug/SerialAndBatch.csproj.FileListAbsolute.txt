@@ -1,0 +1,16 @@
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\bin\Debug\WindowsApplication2.exe
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\bin\Debug\WindowsApplication2.pdb
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\SerialAndBatch.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\SerialAndBatch.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\WindowsApplication2.GoodI.resources
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\WindowsApplication2.GoodR.resources
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\WindowsApplication2.ItemManagement.resources
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\FormWindowTemplateVb.LogInForm.resources
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\WindowsApplication2.manageBatch.resources
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\WindowsApplication2.ManageSerial.resources
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\SerialAndBatch.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\SerialAndBatch.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\WindowsApplication2.exe
+C:\Temp\COM DI\CSharp\04.SerialAndBatch\obj\Debug\WindowsApplication2.pdb

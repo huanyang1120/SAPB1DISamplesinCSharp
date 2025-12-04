@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5FFEB8F-B329-435F-AE80-698800721348}|LoadFromXML.csproj|c:\\temp\\com di\\csharp\\08.loadfromxml\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5FFEB8F-B329-435F-AE80-698800721348}|LoadFromXML.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5FFEB8F-B329-435F-AE80-698800721348}|LoadFromXML.csproj|C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C5FFEB8F-B329-435F-AE80-698800721348}|LoadFromXML.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|LoadFromXML||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\FrmMain.cs",
+              "RelativeDocumentMoniker": "FrmMain.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\FrmMain.cs",
+              "RelativeToolTip": "FrmMain.cs",
+              "ViewState": "AgIAACoCAAAAAAAAAADwv0kCAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:58:11.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\FrmMain.cs",
+              "RelativeDocumentMoniker": "FrmMain.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\FrmMain.cs [Design]",
+              "RelativeToolTip": "FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:56:28.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoadFromXML",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\LoadFromXML.csproj",
+              "RelativeDocumentMoniker": "LoadFromXML.csproj",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\08.LoadFromXML\\LoadFromXML.csproj",
+              "RelativeToolTip": "LoadFromXML.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T15:56:12.01Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

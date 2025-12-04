@@ -1,0 +1,15 @@
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\MetaDataOperations.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\MetaDataOperations.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\Project1.AddPrivateKey.resources
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\Project1.AddUserFields.resources
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\Project1.AddUserTable.resources
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\Project1.ChooseCompany.resources
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\Project1.MetaDataOperations.resources
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\MetaDataOperations.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\MetaDataOperations.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\bin\Debug\MetaDataOperations.exe
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\bin\Debug\MetaDataOperations.pdb
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\MetaDataOperations.exe
+C:\Temp\COM DI\CSharp\02.MetaDataOperations\obj\Debug\MetaDataOperations.pdb

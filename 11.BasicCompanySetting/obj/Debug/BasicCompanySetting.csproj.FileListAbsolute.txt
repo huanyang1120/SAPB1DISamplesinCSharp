@@ -1,0 +1,17 @@
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\bin\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\bin\Debug\FormWindowTemplateVb.pdb
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\BasicCompanySetting.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\BasicCompanySetting.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.AccountServiceForm.resources
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.AddSeriesForm.resources
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.BpSeviceForm.resources
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.CompanyServiceForm.resources
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.LogInForm.resources
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.SeriesServiceForm.resources
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.StartupForm.resources
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\BasicCompanySetting.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\BasicCompanySetting.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\11.BasicCompanySetting\obj\Debug\FormWindowTemplateVb.pdb

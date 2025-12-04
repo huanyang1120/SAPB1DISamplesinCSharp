@@ -1,0 +1,14 @@
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\bin\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\bin\Debug\FormWindowTemplateVb.pdb
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\ApprovalStagesAndTemplates.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\ApprovalStagesAndTemplates.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\FormWindowTemplateVb.ApprovalStagesForm.resources
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\FormWindowTemplateVb.ApprovalTemplateForm.resources
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\FormWindowTemplateVb.LogInForm.resources
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\FormWindowTemplateVb.StartupForm.resources
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\ApprovalStagesAndTemplates.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\ApprovalStagesAndTemplates.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\15.ApprovalStagesAndTemplateServices\obj\Debug\FormWindowTemplateVb.pdb

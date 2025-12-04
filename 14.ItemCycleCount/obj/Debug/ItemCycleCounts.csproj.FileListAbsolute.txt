@@ -1,0 +1,13 @@
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\bin\Debug\ItemCycleCount.exe
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\bin\Debug\ItemCycleCount.pdb
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCounts.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCounts.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCount.ItemCycleCountForm.resources
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCount.LogInForm.resources
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCount.StartupForm.resources
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCounts.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCounts.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCount.exe
+C:\Temp\COM DI\CSharp\14.ItemCycleCount\obj\Debug\ItemCycleCount.pdb

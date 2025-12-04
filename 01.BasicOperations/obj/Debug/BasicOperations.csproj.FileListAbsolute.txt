@@ -1,0 +1,14 @@
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\BasicOperations.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\BasicOperations.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\Project1.BasicOperations.resources
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\Project1.ChooseCompany.resources
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\Project1.DataBrowserOperations.resources
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\Project1.RecordsetOperations.resources
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\BasicOperations.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\BasicOperations.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\01.BasicOperations\bin\Debug\BasicOperations.exe
+C:\Temp\COM DI\CSharp\01.BasicOperations\bin\Debug\BasicOperations.pdb
+C:\Temp\COM DI\CSharp\01.BasicOperations\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\BasicOperations.exe
+C:\Temp\COM DI\CSharp\01.BasicOperations\obj\Debug\BasicOperations.pdb

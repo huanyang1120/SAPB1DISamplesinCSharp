@@ -1,0 +1,11 @@
+C:\Temp\COM DI\CSharp\08.LoadFromXML\bin\Debug\LoadFromXML.exe
+C:\Temp\COM DI\CSharp\08.LoadFromXML\bin\Debug\LoadFromXML.pdb
+C:\Temp\COM DI\CSharp\08.LoadFromXML\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\LoadFromXML.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\LoadFromXML.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\LoadFromXML.FrmMain.resources
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\LoadFromXML.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\LoadFromXML.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\LoadFromXML.exe
+C:\Temp\COM DI\CSharp\08.LoadFromXML\obj\Debug\LoadFromXML.pdb

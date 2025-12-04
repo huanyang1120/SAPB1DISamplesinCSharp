@@ -1,0 +1,11 @@
+C:\Temp\COM DI\CSharp\09.Budget\bin\Debug\BudgetEdit.exe
+C:\Temp\COM DI\CSharp\09.Budget\bin\Debug\BudgetEdit.pdb
+C:\Temp\COM DI\CSharp\09.Budget\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\Budget.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\Budget.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\BGT.frmMain.resources
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\Budget.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\Budget.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\BudgetEdit.exe
+C:\Temp\COM DI\CSharp\09.Budget\obj\Debug\BudgetEdit.pdb

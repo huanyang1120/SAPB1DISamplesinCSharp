@@ -1,0 +1,14 @@
+C:\Temp\COM DI\CSharp\16.Alert Management Service\bin\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\16.Alert Management Service\bin\Debug\FormWindowTemplateVb.pdb
+C:\Temp\COM DI\CSharp\16.Alert Management Service\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\Alert Management.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\Alert Management.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\FormWindowTemplateVb.LogInForm.resources
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\FormWindowTemplateVb.StartupForm.resources
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\FormWindowTemplateVb.SystemAlertForm.resources
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\FormWindowTemplateVb.UserAlertForm.resources
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\Alert Management.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\Alert Management.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\16.Alert Management Service\obj\Debug\FormWindowTemplateVb.pdb

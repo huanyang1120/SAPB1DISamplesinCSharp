@@ -1,0 +1,12 @@
+C:\Temp\COM DI\CSharp\05.order\bin\Debug\ord.exe
+C:\Temp\COM DI\CSharp\05.order\bin\Debug\ord.pdb
+C:\Temp\COM DI\CSharp\05.order\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\order.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\order.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\ord.frmMain.resources
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\ord.SelectCustomer.resources
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\order.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\order.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\ord.exe
+C:\Temp\COM DI\CSharp\05.order\obj\Debug\ord.pdb

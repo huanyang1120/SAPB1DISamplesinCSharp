@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|solutionrelative:choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|solutionrelative:globals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|solutionrelative:choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|BasicOperations||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\basicoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|solutionrelative:basicoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\recordsetoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|solutionrelative:recordsetoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\basicoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|solutionrelative:basicoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC4BA3C0-2EAF-4967-9374-B9E5BEA5BF8E}|BasicOperations.csproj|c:\\temp\\com di\\csharp\\01.basicoperations\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|6185191f-1008-4fb2-a715-3a4e4f27e610"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "globals.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\globals.cs",
+              "RelativeDocumentMoniker": "globals.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\globals.cs",
+              "RelativeToolTip": "globals.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:18:31.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChooseCompany.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\ChooseCompany.cs",
+              "RelativeDocumentMoniker": "ChooseCompany.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\ChooseCompany.cs",
+              "RelativeToolTip": "ChooseCompany.cs",
+              "ViewState": "AgIAAPsBAAAAnJmZmZkgwBMCAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:41:07.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChooseCompany.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\ChooseCompany.cs",
+              "RelativeDocumentMoniker": "ChooseCompany.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\ChooseCompany.cs [Design]",
+              "RelativeToolTip": "ChooseCompany.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:43:20.333Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecordsetOperations.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\RecordsetOperations.cs",
+              "RelativeDocumentMoniker": "RecordsetOperations.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\RecordsetOperations.cs [Design]",
+              "RelativeToolTip": "RecordsetOperations.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:39:16.526Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BasicOperations",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\BasicOperations.csproj",
+              "RelativeDocumentMoniker": "BasicOperations.csproj",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\BasicOperations.csproj",
+              "RelativeToolTip": "BasicOperations.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-21T08:02:14.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BasicOperations.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\BasicOperations.cs",
+              "RelativeDocumentMoniker": "BasicOperations.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\BasicOperations.cs [Design]",
+              "RelativeToolTip": "BasicOperations.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:43:13.899Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BasicOperations.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\BasicOperations.cs",
+              "RelativeDocumentMoniker": "BasicOperations.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\BasicOperations.cs",
+              "RelativeToolTip": "BasicOperations.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAUwOEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:41:00.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\01.BasicOperations\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T04:40:38.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

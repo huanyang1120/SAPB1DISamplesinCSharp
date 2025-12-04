@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\COM DI\\CSharp\\13.SaveXML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71A33C-9B19-4679-B663-B7F5186DBDC0}|DI-SaveXML.csproj|c:\\temp\\com di\\csharp\\13.savexml\\frmsavexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA71A33C-9B19-4679-B663-B7F5186DBDC0}|DI-SaveXML.csproj|solutionrelative:frmsavexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|DI-SaveXML||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71A33C-9B19-4679-B663-B7F5186DBDC0}|DI-SaveXML.csproj|c:\\temp\\com di\\csharp\\13.savexml\\frmsavexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA71A33C-9B19-4679-B663-B7F5186DBDC0}|DI-SaveXML.csproj|solutionrelative:frmsavexml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71A33C-9B19-4679-B663-B7F5186DBDC0}|DI-SaveXML.csproj|c:\\temp\\com di\\csharp\\13.savexml\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|a54ad834-9219-4aa6-b589-607af21c3e26"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DI-SaveXML",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\13.SaveXML\\DI-SaveXML.csproj",
+              "RelativeDocumentMoniker": "DI-SaveXML.csproj",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\13.SaveXML\\DI-SaveXML.csproj",
+              "RelativeToolTip": "DI-SaveXML.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-02T07:30:10.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmSaveXML.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\13.SaveXML\\FrmSaveXML.cs",
+              "RelativeDocumentMoniker": "FrmSaveXML.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\13.SaveXML\\FrmSaveXML.cs",
+              "RelativeToolTip": "FrmSaveXML.cs",
+              "ViewState": "AgIAAK8CAAAAAAAAAAAkwLQCAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:28:14.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmSaveXML.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\13.SaveXML\\FrmSaveXML.cs",
+              "RelativeDocumentMoniker": "FrmSaveXML.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\13.SaveXML\\FrmSaveXML.cs [Design]",
+              "RelativeToolTip": "FrmSaveXML.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:24:56.8Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

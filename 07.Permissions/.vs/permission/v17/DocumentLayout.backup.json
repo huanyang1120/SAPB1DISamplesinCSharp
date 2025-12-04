@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|c:\\temp\\com di\\csharp\\07.permissions\\frmpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|solutionrelative:frmpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|C:\\Temp\\COM DI\\CSharp\\07.Permissions\\permissionapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|solutionrelative:permissionapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|C:\\Temp\\COM DI\\CSharp\\07.Permissions\\frmpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|solutionrelative:frmpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|C:\\Temp\\COM DI\\CSharp\\07.Permissions\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7317ABB-9112-4A61-8C54-020D50F43EED}|permission.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|permission||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PermissionApp.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\PermissionApp.cs",
+              "RelativeDocumentMoniker": "PermissionApp.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\PermissionApp.cs",
+              "RelativeToolTip": "PermissionApp.cs",
+              "ViewState": "AgIAAA4AAACAy8zMzMwXwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:29:18.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAUAAADA/////38pwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:28:43.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPermission.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\frmPermission.cs",
+              "RelativeDocumentMoniker": "frmPermission.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\frmPermission.cs",
+              "RelativeToolTip": "frmPermission.cs",
+              "ViewState": "AgIAAJ8CAAAAAAAAAAAUwMACAACdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:24:54.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmPermission.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\frmPermission.cs",
+              "RelativeDocumentMoniker": "frmPermission.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\frmPermission.cs [Design]",
+              "RelativeToolTip": "frmPermission.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T15:21:22.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "permission",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\permission.csproj",
+              "RelativeDocumentMoniker": "permission.csproj",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\07.Permissions\\permission.csproj",
+              "RelativeToolTip": "permission.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-24T15:21:03.059Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

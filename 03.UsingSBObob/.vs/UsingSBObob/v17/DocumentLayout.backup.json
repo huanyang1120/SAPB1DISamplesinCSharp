@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|c:\\temp\\com di\\csharp\\03.usingsbobob\\duedate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|solutionrelative:duedate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|c:\\temp\\com di\\csharp\\03.usingsbobob\\duedate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|solutionrelative:duedate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|c:\\temp\\com di\\csharp\\03.usingsbobob\\bplist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|solutionrelative:bplist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|c:\\temp\\com di\\csharp\\03.usingsbobob\\bplist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|solutionrelative:bplist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|c:\\temp\\com di\\csharp\\03.usingsbobob\\choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|solutionrelative:choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|c:\\temp\\com di\\csharp\\03.usingsbobob\\choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2660BE0B-EF10-45FF-873C-15A6D6E846E7}|UsingSBObob.csproj|solutionrelative:choosecompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DueDate.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\DueDate.cs",
+              "RelativeDocumentMoniker": "DueDate.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\DueDate.cs",
+              "RelativeToolTip": "DueDate.cs",
+              "ViewState": "AgIAADABAAAAAAAAAADwvz8BAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:13:19.608Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DueDate.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\DueDate.cs",
+              "RelativeDocumentMoniker": "DueDate.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\DueDate.cs [Design]",
+              "RelativeToolTip": "DueDate.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:15:59.383Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BPList.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\BPList.cs",
+              "RelativeDocumentMoniker": "BPList.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\BPList.cs",
+              "RelativeToolTip": "BPList.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAowDABAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:14:07.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BPList.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\BPList.cs",
+              "RelativeDocumentMoniker": "BPList.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\BPList.cs [Design]",
+              "RelativeToolTip": "BPList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:13:54.173Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChooseCompany.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\ChooseCompany.cs",
+              "RelativeDocumentMoniker": "ChooseCompany.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\ChooseCompany.cs",
+              "RelativeToolTip": "ChooseCompany.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwBACAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:08:59.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChooseCompany.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\ChooseCompany.cs",
+              "RelativeDocumentMoniker": "ChooseCompany.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\03.UsingSBObob\\ChooseCompany.cs [Design]",
+              "RelativeToolTip": "ChooseCompany.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:05:33.357Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

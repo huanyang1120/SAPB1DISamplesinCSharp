@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\COM DI\\CSharp\\04.SerialAndBatch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SerialAndBatch||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458E808F-7D34-483B-BABD-09A26E60DFB4}|SerialAndBatch.csproj|c:\\temp\\com di\\csharp\\04.serialandbatch\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458E808F-7D34-483B-BABD-09A26E60DFB4}|SerialAndBatch.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458E808F-7D34-483B-BABD-09A26E60DFB4}|SerialAndBatch.csproj|c:\\temp\\com di\\csharp\\04.serialandbatch\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{458E808F-7D34-483B-BABD-09A26E60DFB4}|SerialAndBatch.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458E808F-7D34-483B-BABD-09A26E60DFB4}|SerialAndBatch.csproj|c:\\temp\\com di\\csharp\\04.serialandbatch\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|a54ad834-9219-4aa6-b589-607af21c3e26"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SerialAndBatch",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\04.SerialAndBatch\\SerialAndBatch.csproj",
+              "RelativeDocumentMoniker": "SerialAndBatch.csproj",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\04.SerialAndBatch\\SerialAndBatch.csproj",
+              "RelativeToolTip": "SerialAndBatch.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-21T09:49:34.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogInForm.cs",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\04.SerialAndBatch\\LogInForm.cs",
+              "RelativeDocumentMoniker": "LogInForm.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\04.SerialAndBatch\\LogInForm.cs",
+              "RelativeToolTip": "LogInForm.cs",
+              "ViewState": "AgIAAHYBAAAAAAAAAAAgwJEBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:47:54.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogInForm.cs [Design]",
+              "DocumentMoniker": "C:\\Temp\\COM DI\\CSharp\\04.SerialAndBatch\\LogInForm.cs",
+              "RelativeDocumentMoniker": "LogInForm.cs",
+              "ToolTip": "C:\\Temp\\COM DI\\CSharp\\04.SerialAndBatch\\LogInForm.cs [Design]",
+              "RelativeToolTip": "LogInForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T09:44:49.737Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

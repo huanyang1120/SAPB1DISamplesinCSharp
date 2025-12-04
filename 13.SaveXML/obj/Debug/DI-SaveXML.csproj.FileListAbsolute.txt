@@ -1,0 +1,15 @@
+C:\Temp\COM DI\CSharp\13.SaveXML\bin\Debug\DI-SaveXML.exe
+C:\Temp\COM DI\CSharp\13.SaveXML\bin\Debug\DI-SaveXML.pdb
+C:\Temp\COM DI\CSharp\13.SaveXML\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\13.SaveXML\bin\Debug\Interop.SHDocVw.dll
+C:\Temp\COM DI\CSharp\13.SaveXML\bin\Debug\AxInterop.SHDocVw.dll
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\DI-SaveXML.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\Interop.SHDocVw.dll
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\AxInterop.SHDocVw.dll
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\DI-SaveXML.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\DI_SaveXML.frmSaveXML.resources
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\DI-SaveXML.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\DI-SaveXML.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\DI-SaveXML.exe
+C:\Temp\COM DI\CSharp\13.SaveXML\obj\Debug\DI-SaveXML.pdb

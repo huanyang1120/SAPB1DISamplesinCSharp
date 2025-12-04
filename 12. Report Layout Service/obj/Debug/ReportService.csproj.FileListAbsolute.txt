@@ -1,0 +1,13 @@
+C:\Temp\COM DI\CSharp\12. Report Layout Service\bin\Debug\ReportService.exe
+C:\Temp\COM DI\CSharp\12. Report Layout Service\bin\Debug\ReportService.pdb
+C:\Temp\COM DI\CSharp\12. Report Layout Service\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.LogInForm.resources
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.ReportLayoutForm.resources
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.StartupForm.resources
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.exe
+C:\Temp\COM DI\CSharp\12. Report Layout Service\obj\Debug\ReportService.pdb

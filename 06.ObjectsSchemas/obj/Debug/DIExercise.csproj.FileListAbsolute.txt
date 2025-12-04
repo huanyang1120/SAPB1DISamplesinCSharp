@@ -1,0 +1,11 @@
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\DIExercise.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\DIExercise.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\Project1.DIExercise.resources
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\DIExercise.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\DIExercise.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\bin\Debug\Project1.exe
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\bin\Debug\Project1.pdb
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\Project1.exe
+C:\Temp\COM DI\CSharp\06.ObjectsSchemas\obj\Debug\Project1.pdb

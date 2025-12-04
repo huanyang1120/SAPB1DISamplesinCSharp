@@ -1,0 +1,13 @@
+C:\Temp\COM DI\CSharp\07.Permissions\bin\Debug\ord.exe
+C:\Temp\COM DI\CSharp\07.Permissions\bin\Debug\ord.pdb
+C:\Temp\COM DI\CSharp\07.Permissions\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\07.Permissions\bin\Debug\Interop.SAPbouiCOM.dll
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\permission.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\Interop.SAPbouiCOM.dll
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\permission.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\ord.frmPermission.resources
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\permission.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\permission.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\ord.exe
+C:\Temp\COM DI\CSharp\07.Permissions\obj\Debug\ord.pdb

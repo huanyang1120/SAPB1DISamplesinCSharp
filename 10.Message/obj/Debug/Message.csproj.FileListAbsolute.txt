@@ -1,0 +1,14 @@
+C:\Temp\COM DI\CSharp\10.Message\bin\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\10.Message\bin\Debug\FormWindowTemplateVb.pdb
+C:\Temp\COM DI\CSharp\10.Message\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\Message.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\Message.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\FormWindowTemplateVb.LogInForm.resources
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\FormWindowTemplateVb.MessageForm.resources
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\FormWindowTemplateVb.SendMsgForm.resources
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\FormWindowTemplateVb.StartupForm.resources
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\Message.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\Message.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\FormWindowTemplateVb.exe
+C:\Temp\COM DI\CSharp\10.Message\obj\Debug\FormWindowTemplateVb.pdb

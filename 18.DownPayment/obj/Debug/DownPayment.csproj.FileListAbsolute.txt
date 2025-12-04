@@ -1,0 +1,11 @@
+C:\Temp\COM DI\CSharp\18.DownPayment\bin\Debug\BudgetEdit.exe
+C:\Temp\COM DI\CSharp\18.DownPayment\bin\Debug\BudgetEdit.pdb
+C:\Temp\COM DI\CSharp\18.DownPayment\bin\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\DownPayment.csproj.AssemblyReference.cache
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\Interop.SAPbobsCOM.dll
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\DownPayment.csproj.ResolveComReference.cache
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\DOWNPAYMENT.frmMain.resources
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\DownPayment.csproj.GenerateResource.cache
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\DownPayment.csproj.CoreCompileInputs.cache
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\BudgetEdit.exe
+C:\Temp\COM DI\CSharp\18.DownPayment\obj\Debug\BudgetEdit.pdb
